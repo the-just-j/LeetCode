@@ -4,7 +4,7 @@
 *.swp
 *.swo
 
-# --- Python 관련 ---
+# --- 01_Array_and_Hashing 관련 ---
 __pycache__/
 *.py[cod]
 *$py.class
