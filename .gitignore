@@ -1,0 +1,35 @@
+# --- IDE 설정 (PyCharm, CLion, VS Code 등) ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Python 관련 ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# --- C / C++ 관련 ---
+# 빌드 결과물 및 실행 파일
+cmake-build-*/
+out/
+build/
+*.exe
+*.out
+*.app
+*.o
+*.obj
+
+# --- OS 관련 (macOS, Windows 시스템 파일) ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
